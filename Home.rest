@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <header style="background-color:black;">
+
 style="text-color:white;">
 <h2 style="color:white;">Martins Welding</h2>
 <hr
@@ -235,3 +236,4 @@ img {vertical-align: middle;}
 </script>
 </body>
 </html> 
+````
